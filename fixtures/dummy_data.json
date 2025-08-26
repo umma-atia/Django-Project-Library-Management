@@ -1,0 +1,78 @@
+[
+  {
+    "model": "library.author",
+    "pk": 1,
+    "fields": {
+      "name": "J.K. Rowling",
+      "biography": "British author, best known for the Harry Potter series."
+    }
+  },
+  {
+    "model": "library.author",
+    "pk": 2,
+    "fields": {
+      "name": "George R.R. Martin",
+      "biography": "American novelist and short story writer, famous for A Song of Ice and Fire."
+    }
+  },
+  {
+    "model": "library.book",
+    "pk": 1,
+    "fields": {
+      "title": "Harry Potter and the Philosopher's Stone",
+      "author": 1,
+      "ISBN": "9780747532699",
+      "category": "Fantasy",
+      "availability_status": true
+    }
+  },
+  {
+    "model": "library.book",
+    "pk": 2,
+    "fields": {
+      "title": "A Game of Thrones",
+      "author": 2,
+      "ISBN": "9780553573404",
+      "category": "Fantasy",
+      "availability_status": false
+    }
+  },
+  {
+    "model": "library.member",
+    "pk": 1,
+    "fields": {
+      "name": "Alice Johnson",
+      "email": "alice@example.com",
+      "membership_date": "2023-01-15"
+    }
+  },
+  {
+    "model": "library.member",
+    "pk": 2,
+    "fields": {
+      "name": "Bob Smith",
+      "email": "bob@example.com",
+      "membership_date": "2023-02-20"
+    }
+  },
+  {
+    "model": "library.borrowrecord",
+    "pk": 1,
+    "fields": {
+      "book": 2,
+      "member": 1,
+      "borrow_date": "2023-03-01",
+      "return_date": null
+    }
+  },
+  {
+    "model": "library.borrowrecord",
+    "pk": 2,
+    "fields": {
+      "book": 1,
+      "member": 2,
+      "borrow_date": "2023-02-10",
+      "return_date": "2023-02-20"
+    }
+  }
+]
